@@ -340,3 +340,183 @@
     transform: translateY(0);
   }
 }
+
+.contact-form-error {
+    color: #ff7777;
+    font-size: 12px;
+    margin: 4px 0 10px;
+    line-height: 1.5;
+}
+
+/* Black and gold theme improvements */
+
+.lawyer-details-page {
+  min-height: 80vh;
+  background: radial-gradient(
+    ellipse at top,
+    rgba(198, 161, 91, 0.06),
+    transparent 50%
+  );
+}
+
+.lawyer-details-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.lawyer-profile {
+  padding: 32px;
+  background: linear-gradient(
+    145deg,
+    var(--color-bg-card),
+    var(--color-bg-alt)
+  );
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  margin-bottom: 32px;
+}
+
+.lawyer-profile-avatar {
+  width: 110px;
+  height: 110px;
+  background: rgba(198, 161, 91, 0.08);
+  font-size: 2rem;
+}
+
+.lawyer-profile-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.lawyer-profile-content h1 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.lawyer-profile-bio {
+  line-height: 1.8;
+}
+
+.lawyer-profile-actions {
+  margin-top: 22px;
+}
+
+.lawyer-details-grid {
+  gap: 24px;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+}
+
+.lawyer-experience,
+.contact-lawyer {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 28px;
+  min-width: 0;
+}
+
+.experience-value {
+  color: var(--color-text);
+}
+
+.language-tag {
+  color: var(--color-gold-light);
+  background: rgba(198, 161, 91, 0.08);
+  border-color: rgba(198, 161, 91, 0.25);
+}
+
+.contact-input {
+  width: 100%;
+  padding: 13px 16px;
+  background: var(--color-bg);
+  border-radius: 8px;
+}
+
+.contact-textarea {
+  min-height: 120px;
+}
+
+.contact-form-error {
+  color: #ffaaaa;
+  font-size: 0.8rem;
+  margin-top: 6px;
+}
+
+/* Success and error modals */
+
+.success-modal,
+.error-modal {
+  background: var(--color-bg-card);
+  color: var(--color-text);
+  border: 1px solid var(--color-gold);
+  border-radius: 16px;
+}
+
+.success-modal h2,
+.error-modal h2 {
+  color: var(--color-gold-light);
+}
+
+.success-modal p,
+.error-modal p {
+  color: var(--color-text-muted);
+}
+
+.success-modal p strong {
+  color: var(--color-gold-light);
+}
+
+.success-modal-close,
+.error-modal-close {
+  color: var(--color-text-muted);
+}
+
+.success-modal-close:hover,
+.error-modal-close:hover {
+  color: var(--color-gold);
+}
+
+.success-modal-icon {
+  background: rgba(120, 214, 154, 0.1);
+  color: #78d69a;
+  border: 1px solid #78d69a;
+}
+
+.error-modal-icon {
+  background: rgba(255, 119, 119, 0.1);
+  color: #ff7777;
+  border: 1px solid #ff7777;
+}
+
+.error-modal-button {
+  background: var(--color-gold);
+  color: var(--color-bg);
+  border-radius: 8px;
+}
+
+.error-modal-button:hover {
+  background: var(--color-gold-light);
+}
+
+@media (max-width: 768px) {
+  .lawyer-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lawyer-profile {
+    padding: 24px;
+  }
+
+  .lawyer-profile-avatar {
+    width: 85px;
+    height: 85px;
+  }
+
+  .lawyer-experience,
+  .contact-lawyer {
+    padding: 22px;
+  }
+}

@@ -82,7 +82,7 @@ function ContactLawyer({ lawyerName, lawyerId }) {
           }}
         />
 
-        {errors.name && <p className="form-error">{errors.name}</p>}
+        {errors.name && <p className="contact-form-error">{errors.name}</p>}
 
         <label className="contact-label" htmlFor="message">
           Message
