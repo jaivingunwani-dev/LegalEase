@@ -43,9 +43,9 @@ onClose={() => window.location.reload()}
 }
 
 const filteredLawyers = lawyers.filter((lawyer) => {
-const matchesName = lawyer.name
-.toLowerCase()
-.includes(searchedTerm.toLowerCase());
+const matchesName = (lawyer.name || "")
+  .toLowerCase()
+  .includes(searchedTerm.toLowerCase());
 
 
 const matchesArea =
