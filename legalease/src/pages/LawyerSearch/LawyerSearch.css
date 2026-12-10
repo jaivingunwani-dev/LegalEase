@@ -1,140 +1,145 @@
-.search-controls {
-  display: flex;
-  gap: var(--space-sm);
-  margin-bottom: var(--space-md);
-  flex-wrap: wrap;
+.lawyer-search-page {
+  min-height: 80vh;
+  background: radial-gradient(
+    ellipse at top,
+    rgba(198, 161, 91, 0.06),
+    transparent 50%
+  );
 }
 
-/* Search form */
+.lawyer-search-page .section-heading {
+  max-width: 850px;
+  margin-bottom: 35px;
+}
 
-.search-form {
+.lawyer-search-page .section-heading h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.lawyer-search-page .eyebrow {
+  color: var(--color-gold);
+}
+
+.lawyer-search-page .search-controls {
   display: flex;
-  gap: var(--space-sm);
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 22px;
+  margin-bottom: 26px;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+}
+
+.lawyer-search-page .search-form {
+  display: flex;
   flex: 1;
+  gap: 12px;
   min-width: 280px;
 }
 
-/* Search input and dropdowns */
-
-.search-bar,
-.lawyer-filter {
-  background-color: var(--color-bg-card);
+.lawyer-search-page .search-bar,
+.lawyer-search-page .lawyer-filter {
+  background: var(--color-bg);
   border: 1px solid var(--color-border);
   color: var(--color-text);
-  padding: 12px 16px;
-  border-radius: 2px;
+  padding: 13px 16px;
+  border-radius: 8px;
   font-family: var(--font-body);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
+  color-scheme: dark;
+  transition: border-color 0.2s ease;
 }
 
-.search-bar {
+.lawyer-search-page .search-bar {
   flex: 1;
-  min-width: 180px;
+  min-width: 0;
 }
 
-.search-bar::placeholder {
+.lawyer-search-page .search-bar::placeholder {
   color: var(--color-text-muted);
 }
 
-.search-bar:focus,
-.lawyer-filter:focus {
+.lawyer-search-page .search-bar:focus,
+.lawyer-search-page .lawyer-filter:focus {
   border-color: var(--color-gold);
   outline: none;
 }
 
-/* Dropdowns */
-
-.lawyer-filter {
+.lawyer-search-page .lawyer-filter {
   min-width: 180px;
   cursor: pointer;
 }
 
-/* Search button */
-
-.search-button {
-  background-color: var(--color-gold);
+.lawyer-search-page .search-button {
+  background: var(--color-gold);
   color: var(--color-bg);
   border: none;
-  padding: 12px 24px;
-  border-radius: 2px;
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  font-weight: 600;
+  padding: 13px 24px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
   cursor: pointer;
-  white-space: nowrap;
-  transition: opacity 0.2s ease;
+  transition: background 0.2s ease;
 }
 
-.search-button:hover {
-  opacity: 0.85;
+.lawyer-search-page .search-button:hover {
+  background: var(--color-gold-light);
 }
 
-.search-button:focus {
-  outline: 2px solid var(--color-gold);
-  outline-offset: 2px;
-}
-
-/* Results */
-
-.results-count {
+.lawyer-search-page .results-count {
   color: var(--color-text-muted);
   font-size: 0.9rem;
-  margin-bottom: var(--space-md);
+  margin-bottom: 24px;
 }
 
-.no-results {
+.lawyer-search-page .no-results {
   color: var(--color-text-muted);
+  background: var(--color-bg-card);
   border: 1px dashed var(--color-border);
-  padding: var(--space-lg);
+  border-radius: 14px;
+  padding: 48px 20px;
   text-align: center;
-  border-radius: 4px;
 }
 
-/* Lawyer cards */
-
-.lawyer-grid {
+.lawyer-search-page .lawyer-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-md);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
 }
 
-/* Tablet */
-
-@media (min-width: 769px) and (max-width: 1100px) {
-  .lawyer-grid {
-    grid-template-columns: repeat(2, 1fr);
+@media (max-width: 1100px) {
+  .lawyer-search-page .lawyer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .search-controls {
+  .lawyer-search-page .search-controls {
     flex-direction: column;
   }
 
-  .search-form,
-  .lawyer-filter {
+  .lawyer-search-page .search-form,
+  .lawyer-search-page .lawyer-filter {
     width: 100%;
   }
 }
 
-/* Mobile */
-
 @media (max-width: 768px) {
-  .lawyer-grid {
+  .lawyer-search-page .lawyer-grid {
     grid-template-columns: 1fr;
   }
 
-  .search-controls {
-    flex-direction: column;
+  .lawyer-search-page .search-controls {
+    padding: 16px;
   }
 
-  .search-form {
-    width: 100%;
+  .lawyer-search-page .search-form {
+    flex-direction: column;
     min-width: 0;
-    flex-direction: column;
   }
 
-  .search-bar,
-  .lawyer-filter,
-  .search-button {
+  .lawyer-search-page .search-bar,
+  .lawyer-search-page .lawyer-filter,
+  .lawyer-search-page .search-button {
     width: 100%;
   }
 }

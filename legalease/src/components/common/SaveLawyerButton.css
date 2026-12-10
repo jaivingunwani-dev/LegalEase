@@ -1,0 +1,27 @@
+.save-lawyer-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: transparent;
+  color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.save-lawyer-button:hover {
+  background: rgba(198, 161, 91, 0.12);
+  border-color: var(--color-gold-light);
+  color: var(--color-gold-light);
+}
+
+.save-lawyer-button.is-saved {
+  background: rgba(198, 161, 91, 0.15);
+  color: var(--color-gold-light);
+}
